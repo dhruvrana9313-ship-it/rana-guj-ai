@@ -1,0 +1,6 @@
+{
+  "name": "Gujarati Voice Translator",
+  "description": "A professional AI-powered translation widget that converts text or speech into Gujarati with high precision and voice output.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
